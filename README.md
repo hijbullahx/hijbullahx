@@ -70,10 +70,9 @@ I primarily work with Python and Django, building web applications, backend syst
 | Project | Description |
 |---|---|
 | [DeepScope](https://dsr.iubat.ac.bd/) | Research management and collaboration platform |
-| [PyLibrary](https://github.com/0xh7ml/PyLibrary) | Library, lab access control and monitoring system |
-| [IntelliGrade](https://github.com/hijbullahx/IntelliGrade) | AI-assisted examination and script evaluation platform |
+| [PyLibrary](https://github.com/hijbullahx/library-lab-portal) | Library, lab access control and monitoring system |
+| [IntelliGrade](https://dsr.iubat.ac.bd/) | AI-assisted examination and script evaluation platform |
 | [Helpline Hello Naogaon](https://helplinehellonaogaon.com/) | Bilingual community service and volunteer management platform |
-| [AeroRUL](https://github.com/hijbullahx/AeroRUL) | Deep learning research on aircraft engine remaining useful life prediction |
 
 <div align="center">
 
