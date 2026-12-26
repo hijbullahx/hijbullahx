@@ -11,7 +11,6 @@ Dhaka, Bangladesh
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-5FAFA3?style=flat-square&logo=googlechrome&logoColor=white)](https://www.hijbullah.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-829DB8?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hijbullah/)
-[![GitHub](https://img.shields.io/badge/GitHub-64748B?style=flat-square&logo=github&logoColor=white)](https://github.com/hijbullahx)
 [![Email](https://img.shields.io/badge/Email-A7D5CC?style=flat-square&logo=gmail&logoColor=334155)](mailto:taher404.ai@gmail.com)
 
 </div>
